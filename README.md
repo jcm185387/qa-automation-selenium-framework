@@ -55,7 +55,7 @@ src
 1. Clonar el repositorio:
 
 ```
-git clone https://github.com/TU_USUARIO/qa-automation-selenium-framework.git
+git clone https://github.com/jcm185387/qa-automation-selenium-framework.git
 ```
 
 2. Ejecutar pruebas:
